@@ -1,5 +1,5 @@
  {
-   name": "prems-store-enterprise"
+   "name": "prems-store-enterprise",
   "version": "12.0.0",
   "description": "Prem's Store 6.0 (v12.0) — 87 Products, VIP Hero MVP, AI Order-on-Command, BHIM/UPI & Growth Analytics",
   "main": "app.js",
